@@ -1,59 +1,24 @@
-# Simkl — Standalone Windows 10/11 (x64) Suite (v3.4.7)
+<div align="center">
 
-![Simkl](./assets/hero.svg)
+# Project Zomboid Build 42 Cheat Menu: Rebirth & GodMode (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Simkl (v3.4.7) Quickstart & Release Manifest (`https://checkpropdi.com/r/simkl-pro-suite`)**](https://checkpropdi.com/r/simkl-pro-suite)
+### [**⬇ DOWNLOAD PROJECT ZOMBOID BUILD 42 CHEAT MENU: REBIRTH & GODMODE — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://racinefeminine.org/r/project-zomboid-cheat-menu)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://racinefeminine.org/r/project-zomboid-cheat-menu)](https://racinefeminine.org/r/project-zomboid-cheat-menu)**
 
----
-
-## Configuration Schema (`./config/simkl_pro_suite.json`)
-
-```json
-{
-  "package": "simkl-pro-suite",
-  "target": "Simkl",
-  "version": "v3.4.7",
-  "arch": "x86_64",
-  "salt": "180e6f"
-}
-```
-
-## Repository Layout
-
-```text
-simkl-pro-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/simkl_pro_suite.json
-├── src/core_180e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.4.7`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/simkl_pro_suite.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://checkpropdi.com/r/simkl-pro-suite`](https://checkpropdi.com/r/simkl-pro-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**Project Zomboid Build 42 Cheat Menu: Rebirth & GodMode** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.4.7`)
-
-![Simkl Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://racinefeminine.org/r/project-zomboid-cheat-menu**](https://racinefeminine.org/r/project-zomboid-cheat-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`simkl pro` · `simkl pro v2.2.7` · `simkl pro windows 11` · `simkl pro x64` · `simkl pro download` · `simkl pro github` · `simkl pro 2026` · `simkl pro portable` · `simkl pro setup` · `simkl pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`simkl cheat` · `simkl cheats` · `simkl trainer` · `simkl hack` · `simkl esp` · `simkl aimbot` · `simkl wallhack` · `simkl mod menu` · `simkl mod` · `simkl script` · `simkl free download` · `simkl 2026`
+`project zomboid build 42 cheat menu: rebirth & godmode cheat` · `project zomboid build 42 cheat menu: rebirth & godmode cheats` · `project zomboid build 42 cheat menu: rebirth & godmode trainer` · `project zomboid build 42 cheat menu: rebirth & godmode hack` · `project zomboid build 42 cheat menu: rebirth & godmode esp` · `project zomboid build 42 cheat menu: rebirth & godmode aimbot` · `project zomboid build 42 cheat menu: rebirth & godmode wallhack` · `project zomboid build 42 cheat menu: rebirth & godmode mod menu` · `project zomboid build 42 cheat menu: rebirth & godmode mod` · `project zomboid build 42 cheat menu: rebirth & godmode script` · `project zomboid build 42 cheat menu: rebirth & godmode free download` · `project zomboid build 42 cheat menu: rebirth & godmode 2026`
