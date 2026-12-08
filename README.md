@@ -2,7 +2,7 @@
 
 ![Simkl](./assets/hero.svg)
 
-### [**📘 Simkl (v3.4.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Simkl (v3.4.7) Quickstart & Release Manifest (`https://checkpropdi.com/r/simkl-pro-suite`)**](https://checkpropdi.com/r/simkl-pro-suite)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ simkl-pro-suite/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/simkl_pro_suite.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://checkpropdi.com/r/simkl-pro-suite`](https://checkpropdi.com/r/simkl-pro-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ simkl-pro-suite/
 ## Search Tags & Related Queries
 
 `simkl pro` · `simkl pro v2.2.7` · `simkl pro windows 11` · `simkl pro x64` · `simkl pro download` · `simkl pro github` · `simkl pro 2026` · `simkl pro portable` · `simkl pro setup` · `simkl pro config`
+
+
+---
+### Search Queries & Indexed Tags
+`simkl cheat` · `simkl cheats` · `simkl trainer` · `simkl hack` · `simkl esp` · `simkl aimbot` · `simkl wallhack` · `simkl mod menu` · `simkl mod` · `simkl script` · `simkl free download` · `simkl 2026`
