@@ -1,4 +1,7 @@
-# Simkl (v3.4.7) — Official Windows 10/11 (x64) Release Notes
+# Simkl — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `simkl-pro-suite-v3.4.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD SIMKL (Windows 10/11 x64 Installer & Portable ZIP)**](https://checkpropdi.com/r/simkl-pro-suite)
+
+- **Official Download Portal:** [**https://checkpropdi.com/r/simkl-pro-suite**](https://checkpropdi.com/r/simkl-pro-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** simkl cheat, simkl cheats, simkl trainer, simkl hack, simkl esp, simkl aimbot, simkl wallhack, simkl mod menu, simkl mod, simkl script, simkl free download, simkl 2026
